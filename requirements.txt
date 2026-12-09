@@ -1,0 +1,2 @@
+pyyaml
+python-mbedtls   # fairino SDK(Robot.py)가 import 시점에 필요
